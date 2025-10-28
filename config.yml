@@ -1,0 +1,7 @@
+# Configuração da VM Debian 13
+box_image: "bento/debian-13"
+vm_name: "vm01"
+vm_hostname: "vm01"
+network_ip: "192.168.56.10"
+vm_cpus: 2
+vm_memory: 2048
